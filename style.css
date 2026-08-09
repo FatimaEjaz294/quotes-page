@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family:Arial, Helvetica, sans-serif;
+    background: linear-gradient(to right, #4966a3, #8bcaf3);
+    padding: 40px;
+}
+
+.container {
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    background-color: rgb(45, 45, 100);
+    color: #ccc;
+    border: none;
+}
+
+#quoteContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.quote-card {
+    background-color: rgb(206, 221, 240);
+    border: 1px solid #ccc;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.quote-card p {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.quote-card h3 {
+    font-size: 15px;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+
+    body {
+        padding: 30px 20px;
+    }
+
+    .container {
+        width: 100%;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    .quote-card {
+        padding: 18px;
+    }
+
+    .quote-card p {
+        font-size: 17px;
+    }
+}
+
+
+/* Mobile */
+@media (max-width: 480px) {
+
+    body {
+        padding: 20px 15px;
+    }
+
+    h1 {
+        font-size: 24px;
+        margin-bottom: 15px;
+    }
+
+    button {
+        width: 100%;
+        padding: 12px;
+        margin-bottom: 20px;
+    }
+
+    .quote-card {
+        padding: 15px;
+    }
+
+    .quote-card p {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    .quote-card h3 {
+        font-size: 13px;
+    }
+}
